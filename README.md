@@ -164,13 +164,11 @@ Then install dotenv: `npm install dotenv` and add `require('dotenv').config()` a
 
 ## Sample Seed Data
 
-| dishId | dishName             | isPublished |
-|--------|----------------------|-------------|
-| d1     | Margherita Pizza     | true        |
-| d2     | Spaghetti Carbonara  | true        |
-| d3     | Caesar Salad         | false       |
-| d4     | Grilled Salmon       | true        |
-| d5     | Beef Burger          | false       |
-| d6     | Chicken Tikka Masala | true        |
-| d7     | Chocolate Lava Cake  | true        |
-| d8     | Tom Yum Soup         | false       |
+| dishId | dishName              | isPublished |
+|--------|-----------------------|-------------|
+| d1     | Dosa                  | true        |
+| d2     | Double Cheese Burger  | true        |
+| d3     | Margherita Pizza      | false       |
+| d4     | Chicken Butter Masala | true        |
+| d5     | Chocolate Pastries    | false       |
+| d6     | Tomato- Soup          | true        |
